@@ -1,7 +1,7 @@
-Sub-terms of [Bibliothek](http://d-nb.info/gnd/4006439-6) in Integrated Authority file (GND) as found with this SPARQL query:
+Untergeordnete Schlagwörter von [Bibliothek](http://d-nb.info/gnd/4006439-6) in der Gemeinsamen Normdatei (GND) basierend auf dieser SPARQL-Abfrage:
 
 ~~~
-# Select all library concepts
+# Select all library terrms
 PREFIX  gndo:   <http://d-nb.info/standards/elementset/gnd#>
 
 select distinct ?concept ?label 
