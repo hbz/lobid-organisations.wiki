@@ -1,4 +1,15 @@
-Sub-terms of [Bibliothek](http://d-nb.info/gnd/4006439-6) in Integrated Authority file (GND):
+Sub-terms of [Bibliothek](http://d-nb.info/gnd/4006439-6) in Integrated Authority file (GND) as found with this SPARQL query:
+
+~~~
+# Select all library concepts
+PREFIX  gndo:   <http://d-nb.info/standards/elementset/gnd#>
+
+select distinct ?concept ?label 
+where {
+  ?concept gndo:broaderTermGeneral+ <http://d-nb.info/gnd/4006439-6> .
+  ?concept gndo:preferredNameForTheSubjectHeading ?label .
+}
+~~~
 
 - [Arbeiterbibliothek](http://d-nb.info/gnd/4353345-0)
 - [Archivbibliothek](http://d-nb.info/gnd/4619965-2)
