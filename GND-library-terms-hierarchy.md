@@ -1,4 +1,4 @@
-[Bibliothek](http://d-nb.info/gnd/4006439-6)
+- [Bibliothek](http://d-nb.info/gnd/4006439-6)
 	- [Arbeiterbibliothek](http://d-nb.info/gnd/4353345-0)
 	- [Archivbibliothek](http://d-nb.info/gnd/4619965-2)
 	- [Behördenbibliothek](http://d-nb.info/gnd/4144349-4)
